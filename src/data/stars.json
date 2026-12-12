@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-11T11:21:12.134Z",
+  "updatedAt": "2026-12-12T11:41:11.862Z",
   "repos": {
     "PyThaiNLP/pythainlp": {
-      "stars": 1177,
+      "stars": 1178,
       "archived": false,
       "fullName": "PyThaiNLP/pythainlp"
     },
     "excalidraw/excalidraw": {
-      "stars": 137242,
+      "stars": 137295,
       "archived": false,
       "fullName": "excalidraw/excalidraw"
     },
@@ -17,17 +17,17 @@
       "fullName": "OpenThaiGPT/openthaigpt"
     },
     "firstcontributions/first-contributions": {
-      "stars": 57146,
+      "stars": 57156,
       "archived": false,
       "fullName": "firstcontributions/first-contributions"
     },
     "hoppscotch/hoppscotch": {
-      "stars": 81092,
+      "stars": 81100,
       "archived": false,
       "fullName": "hoppscotch/hoppscotch"
     },
     "withastro/astro": {
-      "stars": 64701,
+      "stars": 64620,
       "archived": false,
       "fullName": "withastro/astro"
     }
